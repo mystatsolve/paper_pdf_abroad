@@ -1,0 +1,24 @@
+# 크롤링 결과물 (저작권)
+results/
+PDF/
+*/PDF/
+translated/
+*/translated/
+
+# CSV 데이터
+*.csv
+
+# Python 캐시
+__pycache__/
+*.pyc
+*.pyo
+
+# 임시 폴더
+_temp/
+
+# OS 파일
+Thumbs.db
+.DS_Store
+
+# 디버그
+debug_*.html
